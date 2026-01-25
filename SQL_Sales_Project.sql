@@ -50,7 +50,7 @@ INSERT INTO Customers VALUES
 (2, 'Harmanpreeet Kaur', 'Cricketer', 'Punjab', 'Punjab'),
 (3, 'Virat Kohli', 'Cricketer', 'Delhi', 'Delhi'),
 (4, 'Kriti Sanon', 'Actress', 'Mumbai', 'Maharashtra'),
-(5, 'Sanman Kadam', 'Corporate', 'Mumbai', 'Maharashtra');
+(5, 'Rutuja Shinde', 'Corporate', 'Mumbai', 'Maharashtra');
 INSERT INTO Products VALUES
 (101, 'Laptop', 'Technology', 'Computers'),
 (102, 'Printer', 'Technology', 'Accessories'),
@@ -254,6 +254,7 @@ WHERE c.customer_id IS NULL;
 SELECT *
 FROM Orders
 WHERE discount > 0.15 AND profit < 0;
+
 
 
 
