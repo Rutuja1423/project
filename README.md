@@ -1,73 +1,80 @@
-# Sales Performance & Business Insights using SQL Server
+# SQL Sales Data Analysis Project
 
 ## Project Overview
-This project analyzes sales data using **SQL Server** to extract meaningful business insights related to sales performance, customer behavior, profitability, and discount strategies. 
-The goal is to support **data-driven decision-making** through structured SQL analysis.
+
+This project analyzes sales data using SQL to extract meaningful business insights.
+
+The goal is to explore the dataset, perform queries on sales transactions, and generate insights related to revenue, product performance, and customer behavior.
+
+SQL is widely used for **data extraction, transformation, and analysis in business environments**.
 
 ---
 
-## Objective
-- Identify key sales and profit trends  
-- Analyze category-wise and regional performance  
-- Understand customer contribution to total revenue  
-- Evaluate the impact of discounts on profitability  
+## Objectives
+
+* Analyze sales data using SQL queries
+* Extract business insights from transactional data
+* Identify top-performing products and customers
+* Examine revenue trends
 
 ---
 
-## Database Design
-The relational database was designed with the following tables:
-- **Customers**
-- **Products**
-- **Orders**
+## Dataset
 
-### Key Features:
-- Primary and foreign key constraints
-- Normalized table structure
-- Ensured data integrity and efficient querying
+The dataset contains sales transaction records including information such as:
 
----
+* Product details
+* Customer information
+* Sales quantity
+* Sales revenue
+* Transaction dates
 
-## Tools & Technologies
-- **SQL Server**
-- **SQL Server Management Studio (SSMS)**
+This data allows analysis of **sales performance and customer purchasing patterns**.
 
 ---
 
-## Analysis Performed
-- Sales and profit **KPI analysis**
-- **Category-wise** and **state-wise** performance analysis
-- **Customer ranking** using SQL window functions
-- **Monthly sales and profit trend** analysis
-- **Discount vs profitability** analysis
+## Tools and Technologies
+
+The project was performed using:
+
+* SQL
+* Relational Database Management System
+* Data analysis queries
+
+---
+
+## Key SQL Queries
+
+Examples of analysis performed using SQL include:
+
+* Total sales revenue calculation
+* Top selling products
+* Customer purchase analysis
+* Sales trends over time
+* Product category performance
 
 ---
 
 ## Key Insights
-- **Technology** category generates the highest sales and profit.
-- A small group of **top customers contributes a large share of revenue**.
-- **High discounts often lead to low or negative profit margins**.
-- Sales and profit vary significantly across **states**, highlighting regional growth opportunities.
-- Certain **high-value orders incur losses** due to excessive discounting.
+
+The analysis helps identify:
+
+* Best-performing products
+* High-value customers
+* Sales patterns across time periods
+* Revenue distribution across product categories
+
+These insights support **data-driven decision making for business strategy**.
 
 ---
 
 ## Conclusion
-The SQL-based analysis helped identify:
-- High-performing categories and regions  
-- Loss-making discount strategies  
-- Revenue concentration among customers  
 
-These insights can help businesses improve pricing strategies, optimize profitability, and focus on high-impact customers.
+This project demonstrates practical skills in:
 
----
+* SQL querying
+* Business data analysis
+* Data exploration
+* Extracting insights from structured datasets
 
-## Skills Demonstrated
-- SQL querying & optimization  
-- Relational database design  
-- KPI and trend analysis  
-- Business insights generation  
-
----
-
-## 📂 Project Type
-**SQL Data Analysis / Business Intelligence**
+It highlights the importance of SQL in analyzing business data and supporting organizational decision-making.
